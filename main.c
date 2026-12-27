@@ -82,7 +82,7 @@ static const char *ART[] = {
 #define ART_H 11
 
 static const char *INFO[][2] = {
-	{ "Role", "Frontend => Full-stack" },
+	{ "Role", "Frontend Developer" },
 	{ "Origin", "Self-taught" },
 	{ "Uptime", "27 years" },
 	{ "Packages", "TypeScript, Vue, Nuxt, Vite (npm)" },
